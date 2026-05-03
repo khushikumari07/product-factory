@@ -1,0 +1,27 @@
+What This Covers
+
+ Task 1 – factory
+ Task 2 – model functions
+ Task 3 – route tests
+ Task 4 – routes implementation
+ Task 5 – load steps
+ Task 6 – feature file
+ Task 7 – step definitions
+
+
+# How to Run
+npm install
+npm run test
+npm run bdd
+npm start
+
+
+# Important Submission Tip
+
+When submitting:
+
+Copy only required files per task
+Make sure:
+tests pass 
+endpoints return correct status codes 
+naming matches instructions exactly 
